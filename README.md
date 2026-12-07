@@ -87,4 +87,4 @@ Technologies: Python, Machine Learning, Data Analysis
 
 "Learning. Building. Improving. Every day."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BC8CFF,50:6C2BD9,100:090014&height=120&section=footer" width="100%"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BC8CFF,50:6C2BD9,100:090014&height=120&section=footer" width="100%"/></div> 
